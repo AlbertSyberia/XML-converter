@@ -21,3 +21,7 @@
 ```sh
 запустить файл index.html.
 ```
+
+# Попробовать можно здесь
+
+[Переход на сайт](https://converter-pearl-psi.vercel.app)
