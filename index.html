@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="./src/style.css" type="text/css">
+        <title>XML converter</title>
+    </head>
+    <body>
+      <div class="form-container">
+          <h1>Преобразрватель файла XML</h1>
+          <form id="xml-form">
+            <div class="file-select">
+              <label for="source-file">Выберите XML-файл:</label>
+              <input id="source-file" type="file" name="xmlFile" accept=".xml" required multiple />
+            </div>
+            <div class="actions">
+              <label for="choice">Выберите действие:</label>
+              <div class="option">
+                <input id="choice" type="radio" name="choice" value="send">Смена реквизитов для отправки</input>
+                <input id="choice" type="radio" name="choice" value="load">Смена реквизитов для загрузки</input>
+              </div>
+              </div>
+            <button type="submit">Загрузить и обработать</button>
+          </form>
+        </div>
+
+        <div id="message"></div>
+      <script src="./src/main.js"></script>
+    </body>
+</html>

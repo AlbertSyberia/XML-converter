@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: #1a1a2e;
+  color: white;
+  padding: 50px;
+}
+
+.file-select {
+  display: flex;
+  flex-direction: row ;
+  justify-content: center;
+  margin: 20px;
+}
+
+.option {
+    margin: 2% auto;
+}
+
+label {
+  font-size: 20px; 
+}
+
+button {
+    color: white;
+    background-color: #0808d3;
+    padding: 8px 6px;
+    border-radius: 8px;
+    border-color: #0808d3;
+}
+
+
+.action {
+  display: flex;
+  flex-direction: column ;
+  justify-content: center;
+  margin: 20px;
+}
+
+.error {
+  text-align: center;
+  color:red;
+  font-size: 30px;
+  margin: 20px; 
+}
